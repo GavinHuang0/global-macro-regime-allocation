@@ -3,32 +3,32 @@
   "status": "research_only",
   "model_variant": "student_t_7_reduced_core",
   "release_id": "m02_weekly_live_v1",
-  "generated_at": "2026-11-25T04:57:02.671132+00:00",
-  "signal_week": "2026-11-23",
-  "information_cutoff": "2026-11-23T00:00:00-05:00",
-  "macro_as_of": "2026-11-19",
-  "price_as_of": "2026-11-20",
-  "valid_until": "2026-11-30T00:00:00-05:00",
+  "generated_at": "2026-12-01T10:58:58.350923+00:00",
+  "signal_week": "2026-11-30",
+  "information_cutoff": "2026-11-30T00:00:00-05:00",
+  "macro_as_of": "2026-11-25",
+  "price_as_of": "2026-11-27",
+  "valid_until": "2026-12-07T00:00:00-05:00",
   "data_freshness": {
     "status": "fresh",
     "reason": "All required input families passed release-age checks at the signal cutoff."
   },
   "weights": {
-    "SPY": 0.35,
+    "SPY": 0.3500000000000013,
     "IEF": 0.0,
     "TIP": 0.0,
-    "HYG": 0.14999999999999997,
+    "HYG": 0.14981094668920392,
     "BIL": 0.0,
-    "GLD": 0.25,
-    "LQD": 0.25000000000000006
+    "GLD": 0.25000000000000094,
+    "LQD": 0.25018905331079383
   },
   "quadrant_posterior": {
-    "growth_up_inflation_up": 0.30310099652327477,
-    "growth_down_inflation_up": 0.34294639201080124,
-    "growth_up_inflation_down": 0.22524801299695846,
-    "growth_down_inflation_down": 0.12870459846896548
+    "growth_up_inflation_up": 0.3091681306985625,
+    "growth_down_inflation_up": 0.37462211440960014,
+    "growth_up_inflation_down": 0.2023061920150131,
+    "growth_down_inflation_down": 0.11390356287682424
   },
-  "forecast_weekly_return": 0.0016865615464038905,
-  "estimated_annual_volatility": 0.09842663048530571,
+  "forecast_weekly_return": 0.0016712123059135092,
+  "estimated_annual_volatility": 0.09827648335069927,
   "optimization_outcome": "optimal"
 }
