@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "release_id": "m02_weekly_live_v1",
-  "generated_at": "2026-12-08T07:46:09.768791+00:00",
+  "generated_at": "2026-12-09T06:50:30.808645+00:00",
   "signal_week": "2026-12-07",
   "information_cutoff": "2026-12-07T00:00:00-05:00",
   "execution_date": "2026-12-07",
-  "latest_price_download_session": "2026-12-07",
+  "latest_price_download_session": "2026-12-08",
   "runtime_versions": {
     "numpy": "2.5.5",
     "pandas": "3.1.2",
@@ -58,10 +58,10 @@
     "configs/models/m02_release_evidence.yaml": "e9f8cb6c8ca28925d0c057fdaed95cdf08b2ce3a976380b7bf671730dceda512",
     "configs/models/m02_soft_composite.yaml": "0a378c0a121633b2b560c1a452ab027f35b79d7ea4be4e3817b960bf3637f289",
     "configs/models/m02_var1_transition.yaml": "6bf3fc7a575b05ea4a32297a85c95ff28ef3d8d09dc23af9dacce250591d054e",
-    "events": "2404a72133363864e53668abe7f87588aa93ac02aa9fccadadbc1256916acaf5",
-    "manifest": "bc62c9b9b6d2086ca305304dbecfa9e57c5b5bb6692c6f138e8d087896e040a6",
+    "events": "06648fc44d0f889dd86643fe62f66172b69714902da0a17cae3833a9680956f1",
+    "manifest": "368fcbb70c9531ad59553814688ff18e5cb719ce52548ea1b3b143b9a96805d8",
     "mapping": "2e170f01faec84cc72979f79018dda1f3e5b6802e7a47cb3bb61d3d3a604b00f",
-    "prices": "73d42f8d3de5c6c363abd86874a3c2ca152d20a889527f8ece5a331e8010c326",
+    "prices": "4be2f2acd825d880fc6951ef7c4663753a1bd8b2d66392b9e1874b2741268b62",
     "pyproject.toml": "2d8aebaa2a569d917fa34306bc1091cbe809a90b5c5d3ae12521456b3ce87a29",
     "scores": "01a65c504a18aea0be206492bd515722100a4e59142904b1c031c376dc94292d",
     "scripts/download_etf_history.py": "2593ec667aeffd03038c6c1505353c0ee95ace41afd245d1c30e37d6e90a8b77",
@@ -151,8 +151,8 @@
     "src/regime_allocation/reporting/readme_snapshot.py": "6a2fce127d1cd029f671de05e0acfcdeed9510d4aa26848290b3223e8dbcabd3"
   },
   "sha256_outputs": {
-    "latest_allocation.json": "e17217a7ccaacbe3f637d82ef9b179fde55cbd1f731db8a9f8fc561a2cb5bad2",
-    "performance_summary.csv": "5c1b9682242dfba2d18389c0f64794981990b64d93f6b2559840a63a8dc06441"
+    "latest_allocation.json": "3c997c7b4d5e307ed97f448f8938c1fef742a7ac64369e93b586f2a95075a9ea",
+    "performance_summary.csv": "25500ee6957d7a5d51e573b3ffe8e31715eb4913b651e5f0b87bfd5185a57701"
   },
   "history_policy": "Full own-path replay from 2018-01-01; incomplete week excluded from performance.",
   "reconstruction_disclosure": "Newly acquired FRED vintages and mutable Yahoo adjusted prices; not a byte-identical reproduction of the archived publication. Same-history model selection was used; the extended backtest is not an untouched validation sample."

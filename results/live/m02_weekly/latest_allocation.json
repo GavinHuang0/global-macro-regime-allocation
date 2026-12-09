@@ -3,7 +3,7 @@
   "status": "research_only",
   "model_variant": "student_t_7_reduced_core",
   "release_id": "m02_weekly_live_v1",
-  "generated_at": "2026-12-08T07:46:09.768791+00:00",
+  "generated_at": "2026-12-09T06:50:30.808645+00:00",
   "signal_week": "2026-12-07",
   "information_cutoff": "2026-12-07T00:00:00-05:00",
   "macro_as_of": "2026-12-04",
@@ -14,21 +14,21 @@
     "reason": "All required input families passed release-age checks at the signal cutoff."
   },
   "weights": {
-    "SPY": 0.34999999999999976,
+    "SPY": 0.3499999999999999,
     "IEF": 0.0,
     "TIP": 0.0,
     "HYG": 0.15000000000000038,
     "BIL": 0.0,
-    "GLD": 0.24999999999999983,
-    "LQD": 0.25000000000000006
+    "GLD": 0.2500000000000001,
+    "LQD": 0.24999999999999956
   },
   "quadrant_posterior": {
-    "growth_up_inflation_up": 0.28267293845516595,
-    "growth_down_inflation_up": 0.35439263418346933,
-    "growth_up_inflation_down": 0.21756032392258728,
-    "growth_down_inflation_down": 0.14537410343877744
+    "growth_up_inflation_up": 0.2826729384551659,
+    "growth_down_inflation_up": 0.3543926341834693,
+    "growth_up_inflation_down": 0.21756032392258734,
+    "growth_down_inflation_down": 0.1453741034387775
   },
-  "forecast_weekly_return": 0.0016526628392033106,
-  "estimated_annual_volatility": 0.09828576155598107,
+  "forecast_weekly_return": 0.0016526625693775265,
+  "estimated_annual_volatility": 0.09828574884388147,
   "optimization_outcome": "optimal"
 }
