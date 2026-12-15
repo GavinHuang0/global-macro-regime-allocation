@@ -8,17 +8,17 @@ ETF allocations.
 
 ## Model 02 weekly research snapshot
 
-**Research only · FRESH at generation.** Signal week: **2026-12-07**.
+**Research only · FRESH at generation.** Signal week: **2026-12-14**.
 
 Data freshness: All required input families passed release\-age checks at the signal cutoff\.
 
 | Snapshot timing | As of |
 |---|---|
-| Information cutoff | `2026-12-07T00:00:00-05:00` |
-| Latest macro release used | `2026-12-04` |
-| Final price close used | `2026-12-04` |
-| Generated | `2026-12-09T06:50:30Z` |
-| Valid until (exclusive) | `2026-12-14T00:00:00-05:00` |
+| Information cutoff | `2026-12-14T00:00:00-05:00` |
+| Latest macro release used | `2026-12-10` |
+| Final price close used | `2026-12-11` |
+| Generated | `2026-12-15T16:04:39Z` |
+| Valid until (exclusive) | `2026-12-21T00:00:00-05:00` |
 
 The cutoff is Monday 00:00 America/New_York; releases on the signal day are excluded.
 Price coverage records the final close used by estimation and pretrade holdings.
@@ -35,10 +35,10 @@ Price coverage records the final close used by estimation and pretrade holdings.
 
 | Macro quadrant | Posterior probability |
 |---|---:|
-| Growth up / inflation up | 28.3% |
-| Growth down / inflation up | 35.4% |
-| Growth up / inflation down | 21.8% |
-| Growth down / inflation down | 14.5% |
+| Growth up / inflation up | 29.2% |
+| Growth down / inflation up | 33.7% |
+| Growth up / inflation down | 23.1% |
+| Growth down / inflation down | 14.1% |
 
 | Model estimate | Value |
 |---|---:|
