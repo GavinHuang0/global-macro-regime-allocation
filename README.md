@@ -8,17 +8,17 @@ ETF allocations.
 
 ## Model 02 weekly research snapshot
 
-**Research only · FRESH at generation.** Signal week: **2026-12-14**.
+**Research only · FRESH at generation.** Signal week: **2026-12-21**.
 
 Data freshness: All required input families passed release\-age checks at the signal cutoff\.
 
 | Snapshot timing | As of |
 |---|---|
-| Information cutoff | `2026-12-14T00:00:00-05:00` |
-| Latest macro release used | `2026-12-10` |
-| Final price close used | `2026-12-11` |
-| Generated | `2026-12-15T16:04:39Z` |
-| Valid until (exclusive) | `2026-12-21T00:00:00-05:00` |
+| Information cutoff | `2026-12-21T00:00:00-05:00` |
+| Latest macro release used | `2026-12-17` |
+| Final price close used | `2026-12-18` |
+| Generated | `2026-12-22T03:23:11Z` |
+| Valid until (exclusive) | `2026-12-28T00:00:00-05:00` |
 
 The cutoff is Monday 00:00 America/New_York; releases on the signal day are excluded.
 Price coverage records the final close used by estimation and pretrade holdings.
@@ -35,14 +35,14 @@ Price coverage records the final close used by estimation and pretrade holdings.
 
 | Macro quadrant | Posterior probability |
 |---|---:|
-| Growth up / inflation up | 29.2% |
-| Growth down / inflation up | 33.7% |
-| Growth up / inflation down | 23.1% |
-| Growth down / inflation down | 14.1% |
+| Growth up / inflation up | 22.7% |
+| Growth down / inflation up | 33.5% |
+| Growth up / inflation down | 24.9% |
+| Growth down / inflation down | 18.9% |
 
 | Model estimate | Value |
 |---|---:|
-| Forecast weekly return | +0.17% |
+| Forecast weekly return | +0.16% |
 | Ex ante annualized volatility | 9.83% |
 
 Optimization outcome: **optimal**. Return and risk are model estimates, not realized performance or guaranteed outcomes.
