@@ -17,7 +17,7 @@ Data freshness: All required input families passed release\-age checks at the si
 | Information cutoff | `2026-12-28T00:00:00-05:00` |
 | Latest macro release used | `2026-12-24` |
 | Final price close used | `2026-12-24` |
-| Generated | `2026-12-29T04:15:23Z` |
+| Generated | `2026-12-30T02:48:38Z` |
 | Valid until (exclusive) | `2027-01-04T00:00:00-05:00` |
 
 The cutoff is Monday 00:00 America/New_York; releases on the signal day are excluded.
